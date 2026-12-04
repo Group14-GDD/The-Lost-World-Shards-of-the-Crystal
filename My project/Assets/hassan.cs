@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class 3askarScript : MonoBehaviour
+public class hassan : MonoBehaviour
 {
     // Start is called before the first frame update
     void Start()

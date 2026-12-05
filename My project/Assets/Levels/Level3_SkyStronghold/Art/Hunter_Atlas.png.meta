@@ -1,0 +1,783 @@
+fileFormatVersion: 2
+guid: 2b47676a446d6c541ae862fa040c5d08
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hunter_R0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1094
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf04c5fb1dd49a90800000000000000
+      internalID: -7307973183158349894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R0_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1094
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d48a5a93628af00800000000000000
+      internalID: 1128193735690571053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R0_2
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1094
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e914302d2a2548d30800000000000000
+      internalID: 4432758792501019038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R0_3
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1094
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b403a21254a1660800000000000000
+      internalID: 7357268950007171890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R0_4
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1094
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffbb1de67bdc32e0800000000000000
+      internalID: -2144598018704556040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 876
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e334552988c88b0800000000000000
+      internalID: -5148590111914246638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R1_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 876
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a718b489002ca4a0800000000000000
+      internalID: -6580849730241685596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R1_2
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 876
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1645e03b25ac16150800000000000000
+      internalID: 5864190646353286241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R1_3
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 876
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5000249151bf150800000000000000
+      internalID: 5907338534452200877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R1_4
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 876
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0207797a931423b70800000000000000
+      internalID: 8877229531381329952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 658
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28940fe4eb03c9430800000000000000
+      internalID: 3790958580265404802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R2_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 658
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0b84e7d5d3f2c60800000000000000
+      internalID: 7795516951761563818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R2_2
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 658
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6c692b54e53c840800000000000000
+      internalID: 5243138044631369460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R2_3
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 658
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38cda3f63ad8a31d0800000000000000
+      internalID: -3370225638048080765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R2_4
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 658
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f822163d9c603450800000000000000
+      internalID: 6066468120540883191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8d209e7398ccea0800000000000000
+      internalID: -5851150942635632390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R3_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 440
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e2020c473374a90800000000000000
+      internalID: -7329833291989635478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R3_2
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 440
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10ff7e85f736bef0800000000000000
+      internalID: -92825214517252067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R3_3
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 440
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143435edf3fc718d0800000000000000
+      internalID: -2875601963832884415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R3_4
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 440
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cc2a6c4c5b59830800000000000000
+      internalID: 4077364894404627537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 222
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f2fc2b22d457a70800000000000000
+      internalID: 8824043856326504304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R4_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 222
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d987420cc47147ea0800000000000000
+      internalID: -5876045995403085667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R4_2
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 222
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf24e3af3d19f7a0800000000000000
+      internalID: -6343006441004847180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R4_3
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 222
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7a6080416a5a460800000000000000
+      internalID: 7252385379914262438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R4_4
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 222
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcb77e560c83e650800000000000000
+      internalID: 6261001865957719281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R5_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5aaae9d8cb63e40800000000000000
+      internalID: 5635899300139148746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R5_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 4
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c2e46a28d3aec70800000000000000
+      internalID: 9001074436598541404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R5_2
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 4
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222b7f4f24041a110800000000000000
+      internalID: 1270367226217083426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R5_3
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 4
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34b40d0965541a20800000000000000
+      internalID: 3032142358805525564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hunter_R5_4
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 4
+        width: 239
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.02}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104292cc47f050d30800000000000000
+      internalID: 4396937605513028609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Hunter_R4_2: -6343006441004847180
+      Hunter_R5_0: 5635899300139148746
+      Hunter_R5_3: 3032142358805525564
+      Hunter_R3_2: -92825214517252067
+      Hunter_R3_1: -7329833291989635478
+      Hunter_R4_4: 6261001865957719281
+      Hunter_R5_1: 9001074436598541404
+      Hunter_R3_0: -5851150942635632390
+      Hunter_R0_4: -2144598018704556040
+      Hunter_R2_4: 6066468120540883191
+      Hunter_R5_4: 4396937605513028609
+      Hunter_R1_1: -6580849730241685596
+      Hunter_R2_3: -3370225638048080765
+      Hunter_R0_2: 4432758792501019038
+      Hunter_R4_3: 7252385379914262438
+      Hunter_R5_2: 1270367226217083426
+      Hunter_R2_1: 7795516951761563818
+      Hunter_R4_1: -5876045995403085667
+      Hunter_R1_2: 5864190646353286241
+      Hunter_R2_0: 3790958580265404802
+      Hunter_R0_1: 1128193735690571053
+      Hunter_R0_3: 7357268950007171890
+      Hunter_R2_2: 5243138044631369460
+      Hunter_R4_0: 8824043856326504304
+      Hunter_R0_0: -7307973183158349894
+      Hunter_R3_3: -2875601963832884415
+      Hunter_R3_4: 4077364894404627537
+      Hunter_R1_3: 5907338534452200877
+      Hunter_R1_4: 8877229531381329952
+      Hunter_R1_0: -5148590111914246638
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

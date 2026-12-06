@@ -1,19 +1,32 @@
+using System.Collections;
 using UnityEngine;
-using TMPro;
 
 public class CheckpointPopupUI : MonoBehaviour
 {
-    public GameObject popup;
+    [SerializeField] private GameObject popup;
+    private Coroutine hideRoutine;
 
     public void ShowPopup()
     {
+        if (popup == null)
+        {
+            Debug.LogError("CheckpointPopupUI: Popup is not assigned.");
+            return;
+        }
+
         popup.SetActive(true);
-        CancelInvoke(nameof(HidePopup));
-        Invoke(nameof(HidePopup), 2f);
+
+        if (hideRoutine != null)
+            StopCoroutine(hideRoutine);
+
+        hideRoutine = StartCoroutine(HideAfterDelay());
     }
 
-    void HidePopup()
+    private IEnumerator HideAfterDelay()
     {
+        yield return new WaitForSecondsRealtime(2f);
+
         popup.SetActive(false);
+        hideRoutine = null;
     }
 }

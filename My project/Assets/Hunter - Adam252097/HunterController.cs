@@ -33,7 +33,6 @@ public class HunterController : MonoBehaviour
             Jump();
         }
 
-        // Face the direction Hunter is moving
         if (Input.GetKey(L))
         {
             if (spriteRenderer != null)

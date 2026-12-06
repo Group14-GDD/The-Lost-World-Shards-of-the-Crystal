@@ -4,21 +4,25 @@ public class RollingBoulder : MonoBehaviour
 {
     public float rollSpeed = 6f;
     public float enemyKnockbackForce = 12f;
+    public Sprite shatteredSprite;
 
     private Rigidbody2D rb;
+    private SpriteRenderer sr;
     private bool isRolling = false;
+    private bool hasBroken = false;
     private float rollDirection = 1f;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        sr = GetComponent<SpriteRenderer>();
         rb.bodyType = RigidbodyType2D.Dynamic;
         rb.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezeRotation;
     }
 
     void FixedUpdate()
     {
-        if (isRolling)
+        if (isRolling && !hasBroken)
         {
             rb.velocity = new Vector2(rollDirection * rollSpeed, rb.velocity.y);
             transform.Rotate(0f, 0f, -rollDirection * rollSpeed * 50f * Time.fixedDeltaTime);
@@ -27,6 +31,8 @@ public class RollingBoulder : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collision)
     {
+        if (hasBroken) return;
+
         // 1. Hunter pushes the stone to start it rolling
         if (!isRolling && collision.gameObject.CompareTag("Player"))
         {
@@ -50,5 +56,24 @@ public class RollingBoulder : MonoBehaviour
                     enemyRb.velocity = new Vector2(rollDirection * enemyKnockbackForce, 3f);
             }
         }
+    }
+
+    public void Shatter()
+    {
+        if (hasBroken) return;
+        hasBroken = true;
+        isRolling = false;
+
+        rb.velocity = Vector2.zero;
+        rb.bodyType = RigidbodyType2D.Static;
+        GetComponent<Collider2D>().enabled = false;
+        transform.rotation = Quaternion.identity;
+
+        if (shatteredSprite != null)
+        {
+            sr.sprite = shatteredSprite;
+        }
+
+        Destroy(gameObject, 1f);
     }
 }

@@ -15,6 +15,7 @@ public class SpikeTrap : MonoBehaviour
 
     private SpriteRenderer sr;
     private bool isTriggered = false;
+    private bool isExtended = false;
     private bool hasBlood = false;
 
     void Start()
@@ -25,15 +26,33 @@ public class SpikeTrap : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
+        CheckSpikeHit(other);
+    }
+
+    void OnTriggerStay2D(Collider2D other)
+    {
+        CheckSpikeHit(other);
+    }
+
+    void CheckSpikeHit(Collider2D other)
+    {
         if (other.CompareTag("Enemy") || other.CompareTag("Player"))
         {
             if (!isTriggered)
             {
                 StartCoroutine(ActivateSpikes(other.gameObject));
             }
-            else if (!hasBlood)
+            else if (isExtended && !hasBlood)
             {
                 ImpaleTarget(other.gameObject);
+            }
+        }
+        else if (isExtended)
+        {
+            RollingBoulder boulder = other.GetComponent<RollingBoulder>();
+            if (boulder != null)
+            {
+                boulder.Shatter();
             }
         }
     }
@@ -46,6 +65,7 @@ public class SpikeTrap : MonoBehaviour
         yield return new WaitForSeconds(riseStepDelay);
 
         if (extendedSprite != null) sr.sprite = extendedSprite;
+        isExtended = true;
         yield return new WaitForSeconds(riseStepDelay);
 
         if (target != null)
@@ -55,8 +75,9 @@ public class SpikeTrap : MonoBehaviour
 
         yield return new WaitForSeconds(resetDelay);
 
-        // Reset back to hidden clean spikes (remove this block if you want blood to stay permanently)
+        // Reset back to hidden clean spikes
         hasBlood = false;
+        isExtended = false;
         isTriggered = false;
         if (hiddenSprite != null) sr.sprite = hiddenSprite;
     }
@@ -77,7 +98,6 @@ public class SpikeTrap : MonoBehaviour
         else if (target.CompareTag("Player"))
         {
             Debug.Log("Hunter was impaled by the floor spikes!");
-            // Hook up your PlayerHealth script here when ready
         }
     }
 }

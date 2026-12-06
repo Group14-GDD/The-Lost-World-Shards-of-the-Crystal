@@ -48,3 +48,6 @@ TagManager:
   - name: Player
     uniqueID: 2065326887
     locked: 0
+  - name: foreground
+    uniqueID: 3865847299
+    locked: 0

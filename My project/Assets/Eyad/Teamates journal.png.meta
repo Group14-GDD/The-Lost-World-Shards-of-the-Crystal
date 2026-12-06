@@ -1,0 +1,280 @@
+fileFormatVersion: 2
+guid: d27580ea3dde98641b290bb55aedc4ba
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Teamates journal_16
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 83
+        width: 437
+        height: 641
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b0611c46887a2449969d6803e6299b0
+      internalID: -1815316339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teamates journal_18
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 20
+        width: 398
+        height: 615
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ee7944c3aa20dd4588565eef7f3fd1f
+      internalID: -1994253953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teamates journal_20
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 112
+        width: 434
+        height: 468
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80935a527aad91340a3721f808cf655b
+      internalID: 285957959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teamates journal_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 447
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef7ee8bf4ef2ee948b3bb7fd270169e2
+      internalID: 319969352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teamates journal_32
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 107
+        width: 340
+        height: 501
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d91eda2bce0a6cb4d8acb7ed21e1b42d
+      internalID: 610821374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Teamates journal_16: -1815316339
+      Teamates journal_48: -1861347448
+      Teamates journal_42: 174817963
+      Teamates journal_31: 674786947
+      Teamates journal_43: -684562074
+      Teamates journal_37: 1172920916
+      Teamates journal_45: 936411375
+      Teamates journal_0: -2069929214
+      Teamates journal_6: 656251722
+      Teamates journal_19: -80025887
+      Teamates journal_24: -1756079763
+      Teamates journal_5: 486018228
+      Teamates journal_34: 1822855176
+      Teamates journal_14: -1429792081
+      Teamates journal_28: 1057101432
+      Teamates journal_32: 610821374
+      Teamates journal_50: -71962238
+      Teamates journal_8: -1197297060
+      Teamates journal_40: 1681738818
+      Teamates journal_17: -18232230
+      Teamates journal_11: -333938856
+      Teamates journal_20: 285957959
+      Teamates journal_26: 1266010733
+      Teamates journal_33: -405917525
+      Teamates journal_23: -1021364412
+      Teamates journal_49: -142661993
+      Teamates journal_29: -187547660
+      Teamates journal_10: -1114016363
+      Teamates journal_25: 1521206516
+      Teamates journal_35: -879341041
+      Teamates journal_7: 1077924989
+      Teamates journal_39: 803369049
+      Teamates journal_41: 1336139210
+      Teamates journal_30: -1052255661
+      Teamates journal_38: -1697184963
+      Teamates journal_21: 319969352
+      Teamates journal_27: -223902606
+      Teamates journal_3: 19093556
+      Teamates journal_22: 1497112218
+      Teamates journal_12: -565152342
+      Teamates journal_51: -385772111
+      Teamates journal_47: -290500834
+      Teamates journal_9: 684869418
+      Teamates journal_4: 155665547
+      Teamates journal_46: -2104936313
+      Teamates journal_13: -1846521610
+      Teamates journal_36: 1428964139
+      Teamates journal_1: 409197635
+      Teamates journal_2: -771560883
+      Teamates journal_18: -1994253953
+      Teamates journal_44: 759857897
+      Teamates journal_15: -2033540574
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

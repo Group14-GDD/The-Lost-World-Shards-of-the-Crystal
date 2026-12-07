@@ -5,6 +5,7 @@ public class FallingBoulder : MonoBehaviour
     public float detectionWidth = 2f;
     public float detectionDepth = 12f;
     public float fallGravity = 1.5f;
+    public int damage = 1;
     public Sprite shatteredSprite;
 
     private Rigidbody2D rb;
@@ -45,7 +46,12 @@ public class FallingBoulder : MonoBehaviour
 
         if (collision.gameObject.CompareTag("Player"))
         {
-            Debug.Log("Boulder hit Hunter!");
+            PlayerHealth health = collision.gameObject.GetComponent<PlayerHealth>();
+            if (health != null)
+            {
+                health.TakeDamage(damage);
+            }
+
             BreakIntoPieces();
         }
         else if (collision.gameObject.layer == LayerMask.NameToLayer("Ground"))

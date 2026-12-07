@@ -1,10 +1,9 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class DeathZone : MonoBehaviour
 {
-    public Transform respawnPoint; // Optional: leave empty to respawn at level start
+    [Tooltip("Fallback point if ZoneProgressionManager is not in the scene.")]
+    public Transform respawnPoint; 
 
     private Vector3 defaultSpawn;
 
@@ -19,11 +18,15 @@ public class DeathZone : MonoBehaviour
     {
         if (!other.CompareTag("Player")) return;
 
-        // If your team has a Health/Damage script on Hunter, you can call TakeDamage() here instead
-        Rigidbody2D rb = other.GetComponent<Rigidbody2D>();
-        if (rb != null)
-            rb.velocity = Vector2.zero;
-
-        other.transform.position = (respawnPoint != null) ? respawnPoint.position : defaultSpawn;
+        if (ZoneProgressionManager.Instance != null)
+        {
+            ZoneProgressionManager.Instance.RespawnPlayerInCurrentZone();
+        }
+        else
+        {
+            other.transform.position = (respawnPoint != null) ? respawnPoint.position : defaultSpawn;
+            Rigidbody2D rb = other.GetComponent<Rigidbody2D>();
+            if (rb != null) rb.velocity = Vector2.zero;
+        }
     }
 }

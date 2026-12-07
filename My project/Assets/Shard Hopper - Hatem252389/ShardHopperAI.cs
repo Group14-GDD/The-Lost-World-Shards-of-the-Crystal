@@ -13,6 +13,7 @@ public class ShardHopperAI : MonoBehaviour
     public float detectionRange = 7f;
     public float attackRange = 3.2f;
     public float attackCooldown = 2f;
+    public int contactDamage = 1;
 
     private Transform player;
     private Rigidbody2D rb;
@@ -128,11 +129,22 @@ public class ShardHopperAI : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Player"))
+        DamagePlayer(collision.gameObject);
+    }
+
+    void OnCollisionStay2D(Collision2D collision)
+    {
+        DamagePlayer(collision.gameObject);
+    }
+
+    void DamagePlayer(GameObject target)
+    {
+        if (!target.CompareTag("Player")) return;
+
+        PlayerHealth health = target.GetComponent<PlayerHealth>();
+        if (health != null)
         {
-            Debug.Log("Shard Hopper hit Hunter!");
-            // Hook up your team's player health method here when ready, e.g.:
-            // collision.gameObject.GetComponent<PlayerHealth>()?.TakeDamage(1);
+            health.TakeDamage(contactDamage);
         }
     }
 

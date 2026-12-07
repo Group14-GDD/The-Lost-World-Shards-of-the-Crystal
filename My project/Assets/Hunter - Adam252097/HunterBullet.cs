@@ -52,7 +52,14 @@ public class HunterBullet : MonoBehaviour
         {
             int finalDamage = damage > 0 ? damage : 1;
 
-            // Support Crystal Guard (EyadCrystalGuard)
+            AskarFinalBoss finalBoss = other.GetComponentInParent<AskarFinalBoss>();
+            if (finalBoss != null)
+            {
+                finalBoss.TakeDamage(finalDamage);
+                Destroy(gameObject);
+                return;
+            }
+
             EyadCrystalGuard crystalGuard = other.GetComponentInParent<EyadCrystalGuard>();
             if (crystalGuard != null)
             {
@@ -61,7 +68,6 @@ public class HunterBullet : MonoBehaviour
                 return;
             }
 
-            // Support teammates' enemies (EnemyController)
             EnemyController enemyController = other.GetComponentInParent<EnemyController>();
             if (enemyController != null)
             {
@@ -70,11 +76,6 @@ public class HunterBullet : MonoBehaviour
                 return;
             }
 
-            Destroy(gameObject);
-        }
-
-        if (other.CompareTag("Wall"))
-        {
             Destroy(gameObject);
         }
     }

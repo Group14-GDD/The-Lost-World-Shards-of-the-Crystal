@@ -1709,12 +1709,32 @@ PrefabInstance:
       value: HealthBar Prefab
       objectReference: {fileID: 0}
     - target: {fileID: 8249460794774228652, guid: b2958b636cafed341b4430d75d632f42, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8249460794774228652, guid: b2958b636cafed341b4430d75d632f42, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8249460794774228652, guid: b2958b636cafed341b4430d75d632f42, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8249460794774228652, guid: b2958b636cafed341b4430d75d632f42, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8249460794774228652, guid: b2958b636cafed341b4430d75d632f42, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 68.149994
+      objectReference: {fileID: 0}
+    - target: {fileID: 8249460794774228652, guid: b2958b636cafed341b4430d75d632f42, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -261.39
+      value: 94.94379
       objectReference: {fileID: 0}
     - target: {fileID: 8249460794774228652, guid: b2958b636cafed341b4430d75d632f42, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 116.59
+      value: -34.074993
       objectReference: {fileID: 0}
     - target: {fileID: 8249460795347720376, guid: b2958b636cafed341b4430d75d632f42, type: 3}
       propertyPath: m_Pivot.x
@@ -2192,7 +2212,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   target: {fileID: 452327255}
-  offset: {x: 0, y: 1.5, z: -10}
+  offset: {x: 9, y: 1.5, z: -10}
   smoothSpeed: 6
 --- !u!1 &1897308885
 GameObject:

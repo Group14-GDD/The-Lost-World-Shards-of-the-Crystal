@@ -17,7 +17,7 @@ public class EyadCrystalGuard : MonoBehaviour
     [Header("Slam Hitbox")]
     public Transform attackPoint;
     public float attackRadius = 1.3f;
-    public int attackDamage = 2;
+    public int attackDamage = 1;
     public LayerMask playerLayer;
 
     private Transform player;
@@ -129,7 +129,15 @@ public class EyadCrystalGuard : MonoBehaviour
         Collider2D hitPlayer = Physics2D.OverlapCircle(hitOrigin, attackRadius, playerLayer);
         if (hitPlayer != null)
         {
-            Debug.Log("Crystal Guard slammed Hunter for " + attackDamage + " damage!");
+            EyadHunterStats stats = hitPlayer.GetComponentInParent<EyadHunterStats>();
+            if (stats != null)
+            {
+                stats.TakeDamage(attackDamage);
+            }
+            else
+            {
+                hitPlayer.SendMessageUpwards("TakeDamage", attackDamage, SendMessageOptions.DontRequireReceiver);
+            }
         }
 
         yield return new WaitForSeconds(0.35f);

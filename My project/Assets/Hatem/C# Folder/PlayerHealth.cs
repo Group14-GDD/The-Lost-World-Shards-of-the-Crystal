@@ -13,6 +13,8 @@ public class PlayerHealth : MonoBehaviour
     public Slider healthSlider;
     public Image healthFillImage;
 
+    [HideInInspector] public bool hasShield = false;
+
     private bool isInvincible = false;
     private SpriteRenderer sr;
 
@@ -30,7 +32,7 @@ public class PlayerHealth : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
-        if (isInvincible) return;
+        if (isInvincible || hasShield) return;
 
         currentHealth -= damage;
         UpdateHealthUI();
@@ -63,6 +65,8 @@ public class PlayerHealth : MonoBehaviour
 
     void Die()
     {
+        hasShield = false;
+        if (sr != null) sr.color = Color.white;
         ResetHealth();
 
         if (ZoneProgressionManager.Instance != null)

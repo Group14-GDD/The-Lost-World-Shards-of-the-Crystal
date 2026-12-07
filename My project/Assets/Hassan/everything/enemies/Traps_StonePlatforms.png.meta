@@ -1,0 +1,1333 @@
+fileFormatVersion: 2
+guid: 0c2913cc7fee2344fb913d6669a280ce
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_0
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1408
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c56bf3f01cea87c47b5efbfaf5a35435
+      internalID: -1716613383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_1
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1424
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4df40c82e77860b4b8ce2ed22ff3d953
+      internalID: 826174935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_2
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 1255
+        width: 334
+        height: 227
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 851759eac7d363d4fb6e79680d3a7021
+      internalID: -1182249889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_3
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 1255
+        width: 334
+        height: 286
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d3ece9ff017f874f94e812aefde44f2
+      internalID: -467541391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_4
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1255
+        width: 330
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3282ca1165800e34ebf57e6b1ee3e19a
+      internalID: -2144172570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_5
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 1405
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abd94bc700af49b48a4c86576b9bf9e1
+      internalID: 270587724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_6
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1255
+        width: 332
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7683abaff0caa00428b9796a16774017
+      internalID: -2037990129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_7
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1142
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c139b26cbd77d9418439737c721380c
+      internalID: -1381653608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_8
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1136
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea625fca65ce5b84880e5962d3b2fd07
+      internalID: -160185771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_9
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 858
+        width: 278
+        height: 278
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 798ad339e3ed29149acd4bb2f5407a8d
+      internalID: -196259193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_10
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 858
+        width: 340
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccca89984c0875b4d811562f76fa7892
+      internalID: 338269014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_11
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 1058
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c289c517b2b73f74889b64eff334fcd9
+      internalID: 1546949240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_12
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 858
+        width: 275
+        height: 278
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da113528235e95a4aba345bd0718c04a
+      internalID: -781457743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_13
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 939
+        width: 197
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08fdea89821042941aed6ed85d0f1772
+      internalID: 1036503360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_14
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 1039
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e6b8bf4996809143956684009157e43
+      internalID: 687610798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_15
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 1055
+        width: 61
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0d79de74f7144e4e93b6fa0a083378d
+      internalID: 319306407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_16
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 1017
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59672f3720ffa154abdda639334762dc
+      internalID: 272118746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_17
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1002
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c943853700dce642b9c08d05013ad6b
+      internalID: -738595403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_18
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 983
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 319bc8ddf59001742a041899b71b959c
+      internalID: 1052475865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_19
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 983
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1ff2a4dbb696114e9a0f32143996c8d
+      internalID: 2144619562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_20
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 971
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a17aed8fffdb937459778b51930369d0
+      internalID: 1505084949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_21
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 858
+        width: 153
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f2f7a5cfdcc3b44be5e462cf95a471
+      internalID: 934313865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_22
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 899
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86908d66b2f2729409eb022940701aeb
+      internalID: -737876817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_23
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 961
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d7abf56871e03f4d99cd3894e446dc0
+      internalID: 645812834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_24
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 930
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2980031545e8e7d409f125c8e7b04888
+      internalID: -181247424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_25
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 936
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ff25639213c4a4597ac56f627b9d2f
+      internalID: -1558116908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_26
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 836
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c335f569def7b6841a6008808a811dd9
+      internalID: -1864841612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_27
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 836
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf0371d8d1474d54b81cb8b0267dd9ee
+      internalID: 720252156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_28
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 827
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c59d364767dfc7d4d9caeb3001114542
+      internalID: 1746714835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_29
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 811
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea4e105cceeebf047815350df2900774
+      internalID: -472623266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_30
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 836
+        width: 75
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1047954cbc845bb4d80e66d3b62f40cc
+      internalID: -1942083636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_31
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 730
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeae22c4236f730419c4017c321503e2
+      internalID: 1747372206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_32
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 708
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b2e15bd9c273744b78547d228ab696
+      internalID: -1542306180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_33
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 717
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da83e811a1081574b979afa6c4cd5401
+      internalID: 1809332080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_34
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 477
+        width: 244
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366b960ccf4f91d4cb22408ec2b96f13
+      internalID: -1605376885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_35
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 667
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec26ca5b93c89544c8b82fdebbac1100
+      internalID: -50135560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_36
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 475
+        width: 325
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 536f63818708ef94899b2d6ab58220bf
+      internalID: -1959212014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_37
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 670
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 286f73e788395a14ca2ac01a88a8c4c4
+      internalID: 447139590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_38
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 439
+        width: 245
+        height: 315
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8046406d170293c4087a7e7e09c4a2f4
+      internalID: 656880785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_39
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 394
+        width: 314
+        height: 350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38f94433e99ba154589bf25c11d6b2be
+      internalID: -1363043855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_40
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 570
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d36783dfbedfde43ba58a27a7e63533
+      internalID: -812680293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_41
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 480
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b3bc07f44eafba48b5b31cd146fc348
+      internalID: -1830519692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_42
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 467
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad5251c4753906945bc6dcddc46ca506
+      internalID: -1509551000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_43
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 483
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6cd4822c179e4a4bb09eda888d1561f
+      internalID: -1100485152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_44
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 430
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2069ee35bd9cbcf43a35e1428c1ce333
+      internalID: -534589218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_45
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 395
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36046ce94deb52847a94db390703fcf3
+      internalID: -109391200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_46
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 127
+        width: 359
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d981c2096b08aa4eb95e66dc4dfa6e7
+      internalID: 480751933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_47
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 270
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6765822356ca3bb41b39a474e115b8e6
+      internalID: -1205518072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_48
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 274
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf579b5446fd2b5499bfad5d086c841b
+      internalID: -119762354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_49
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 133
+        width: 356
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96114f645e6e5c54ba20a267428ffb01
+      internalID: 2064549051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_50
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 111
+        width: 356
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 494f92ee38609e6468d2530a2d881fed
+      internalID: 627783915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_51
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 102
+        width: 357
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98b118a1544085f4ebed773c4f9d6d64
+      internalID: -818751614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_52
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 98
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b8320961b26f054989ed02e87cc377e
+      internalID: -567071599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_53
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 95
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 692ff9c0b8d43b74fbddf30b61e2e7e5
+      internalID: 143102784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Traps_StonePlatforms_54
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 99
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5250afc554d73d842b67c91209d488b4
+      internalID: -1773305922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Traps_StonePlatforms_20: 1505084949
+      Traps_StonePlatforms_31: 1747372206
+      Traps_StonePlatforms_52: -567071599
+      Traps_StonePlatforms_49: 2064549051
+      Traps_StonePlatforms_32: -1542306180
+      Traps_StonePlatforms_33: 1809332080
+      Traps_StonePlatforms_5: 270587724
+      Traps_StonePlatforms_13: 1036503360
+      Traps_StonePlatforms_34: -1605376885
+      Traps_StonePlatforms_38: 656880785
+      Traps_StonePlatforms_8: -160185771
+      Traps_StonePlatforms_24: -181247424
+      Traps_StonePlatforms_46: 480751933
+      Traps_StonePlatforms_37: 447139590
+      Traps_StonePlatforms_54: -1773305922
+      Traps_StonePlatforms_1: 826174935
+      Traps_StonePlatforms_17: -738595403
+      Traps_StonePlatforms_7: -1381653608
+      Traps_StonePlatforms_40: -812680293
+      Traps_StonePlatforms_27: 720252156
+      Traps_StonePlatforms_25: -1558116908
+      Traps_StonePlatforms_35: -50135560
+      Traps_StonePlatforms_22: -737876817
+      Traps_StonePlatforms_30: -1942083636
+      Traps_StonePlatforms_4: -2144172570
+      Traps_StonePlatforms_26: -1864841612
+      Traps_StonePlatforms_44: -534589218
+      Traps_StonePlatforms_16: 272118746
+      Traps_StonePlatforms_19: 2144619562
+      Traps_StonePlatforms_45: -109391200
+      Traps_StonePlatforms_47: -1205518072
+      Traps_StonePlatforms_29: -472623266
+      Traps_StonePlatforms_15: 319306407
+      Traps_StonePlatforms_21: 934313865
+      Traps_StonePlatforms_0: -1716613383
+      Traps_StonePlatforms_39: -1363043855
+      Traps_StonePlatforms_53: 143102784
+      Traps_StonePlatforms_42: -1509551000
+      Traps_StonePlatforms_51: -818751614
+      Traps_StonePlatforms_11: 1546949240
+      Traps_StonePlatforms_36: -1959212014
+      Traps_StonePlatforms_9: -196259193
+      Traps_StonePlatforms_12: -781457743
+      Traps_StonePlatforms_10: 338269014
+      Traps_StonePlatforms_43: -1100485152
+      Traps_StonePlatforms_2: -1182249889
+      Traps_StonePlatforms_28: 1746714835
+      Traps_StonePlatforms_6: -2037990129
+      Traps_StonePlatforms_14: 687610798
+      Traps_StonePlatforms_48: -119762354
+      Traps_StonePlatforms_18: 1052475865
+      Traps_StonePlatforms_23: 645812834
+      Traps_StonePlatforms_3: -467541391
+      Traps_StonePlatforms_41: -1830519692
+      Traps_StonePlatforms_50: 627783915
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

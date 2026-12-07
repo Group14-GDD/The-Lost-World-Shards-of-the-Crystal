@@ -1,0 +1,788 @@
+fileFormatVersion: 2
+guid: 48b338983e2616641afdcd64c501a972
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1308
+        width: 212
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cfee2916636ba946ba771610b72066b
+      internalID: 1286784117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_1
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1308
+        width: 165
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 010d02de8f2524040b4864ca7ad16c2e
+      internalID: 84942079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_2
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1308
+        width: 56
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04a8b72bfa204a5409e9769f5d6120ce
+      internalID: -1942425406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_3
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1308
+        width: 166
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a062ed90e0ae6a4490493312cb951f9
+      internalID: 2080718989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_4
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 1308
+        width: 212
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fb4f98bc8a96004daf5f405a87b28e9
+      internalID: -1630091878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_6
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 966
+        width: 239
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adb034f209eaa664380c35f3b235e3b5
+      internalID: 390042094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_7
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 1162
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71c31878016e3de45965c6f340b04c93
+      internalID: -138399898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_8
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1123
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a3c547284017324393e71923db4954a
+      internalID: -269191926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_9
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 1124
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97b47de5f9181f3449f93969e6d1d4dd
+      internalID: -1040632768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_10
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 899
+        width: 182
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbc24deefe4b116479fa43ca745faaea
+      internalID: 1380640407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_11
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 939
+        width: 185
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 144075c4b613f4843ae93262b231f801
+      internalID: 277165762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_12
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 1067
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f88e2b7591be62749acf9bbe61c3a8d0
+      internalID: 75069929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_13
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 921
+        width: 233
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424e95fc4b0c5914f856aaea84f07194
+      internalID: -241519253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_14
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 899
+        width: 181
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dd70a1cf380a1d4a95b86032742145d
+      internalID: -929619969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_15
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 1011
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca8a5a90cdc6f2a4b9270c6fa33d0489
+      internalID: -977209979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_16
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 933
+        width: 56
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f13779c05039f34eb8a410ddb9333f4
+      internalID: -1846956900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_17
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 939
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41400fe43ec46a74cb7272b39a0014ca
+      internalID: 1430362098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_18
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 917
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79216d6f349789c47990abb508837a1d
+      internalID: -531998637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_19
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 923
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 463b94a6284ff9241bb7a4f3705d42b8
+      internalID: -1764285212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_20
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 420
+        width: 203
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2496e916043491744bc1154bf66dca58
+      internalID: 375637697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_21
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 415
+        width: 221
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 584b788d8c95c13468062582cd1427cb
+      internalID: 1670823435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_22
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 420
+        width: 253
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4491b2ba49998a845b30a25c6d0e4b55
+      internalID: 1476086663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_23
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 411
+        width: 303
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176be804db517c44d91174e9d61a279a
+      internalID: -1415901548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_24
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 411
+        width: 303
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25185202d27f24544a92d6deb384d58d
+      internalID: 927034568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_25
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 33
+        width: 175
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 714d461837a950f49877f3fff1eb05b0
+      internalID: 299303202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_26
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 67
+        width: 119
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dda3c201fce8b80499b7ef5380b2cee2
+      internalID: -1233520205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_27
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 67
+        width: 144
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85cc7bbd0c6412744a16cfcf977abdf4
+      internalID: -1079450699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_29
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 75
+        width: 209
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da0ffd09de9a4b84fa210bffa91b2653
+      internalID: 1979764645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_31
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 28
+        width: 203
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc41581911ee6da4cb3c4e9e97c1fd65
+      internalID: -1757688915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coins_Hearts_Journal_Crystals_33
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 96
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 686469ec4095bfb43a01e98832bca599
+      internalID: -1350369586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Coins_Hearts_Journal_Crystals_32: 1636681178
+      Coins_Hearts_Journal_Crystals_3: 2080718989
+      Coins_Hearts_Journal_Crystals_34: -456012642
+      Coins_Hearts_Journal_Crystals_8: -269191926
+      Coins_Hearts_Journal_Crystals_27: -1079450699
+      Coins_Hearts_Journal_Crystals_26: -1233520205
+      Coins_Hearts_Journal_Crystals_10: 1380640407
+      Coins_Hearts_Journal_Crystals_15: -977209979
+      Coins_Hearts_Journal_Crystals_18: -531998637
+      Coins_Hearts_Journal_Crystals_28: 705450979
+      Coins_Hearts_Journal_Crystals_2: -1942425406
+      Coins_Hearts_Journal_Crystals_12: 75069929
+      Coins_Hearts_Journal_Crystals_25: 299303202
+      Coins_Hearts_Journal_Crystals_33: -1350369586
+      Coins_Hearts_Journal_Crystals_16: -1846956900
+      Coins_Hearts_Journal_Crystals_20: 375637697
+      Coins_Hearts_Journal_Crystals_23: -1415901548
+      Coins_Hearts_Journal_Crystals_11: 277165762
+      Coins_Hearts_Journal_Crystals_13: -241519253
+      Coins_Hearts_Journal_Crystals_4: -1630091878
+      Coins_Hearts_Journal_Crystals_5: -175471012
+      Coins_Hearts_Journal_Crystals_31: -1757688915
+      Coins_Hearts_Journal_Crystals_21: 1670823435
+      Coins_Hearts_Journal_Crystals_6: 390042094
+      Coins_Hearts_Journal_Crystals_30: -833815692
+      Coins_Hearts_Journal_Crystals_9: -1040632768
+      Coins_Hearts_Journal_Crystals_14: -929619969
+      Coins_Hearts_Journal_Crystals_24: 927034568
+      Coins_Hearts_Journal_Crystals_19: -1764285212
+      Coins_Hearts_Journal_Crystals_1: 84942079
+      Coins_Hearts_Journal_Crystals_0: 1286784117
+      Coins_Hearts_Journal_Crystals_7: -138399898
+      Coins_Hearts_Journal_Crystals_22: 1476086663
+      Coins_Hearts_Journal_Crystals_29: 1979764645
+      Coins_Hearts_Journal_Crystals_17: 1430362098
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

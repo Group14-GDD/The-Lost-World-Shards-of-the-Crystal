@@ -1,0 +1,958 @@
+fileFormatVersion: 2
+guid: dca710e55d232964ebe0fba995887fc0
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: part1_camp_objectsss_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 588
+        width: 563
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98d612e78d956d84b9ad14e888c142a8
+      internalID: 1516342050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_1
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 581
+        width: 426
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fa75300390fe6d42932e13a62e2d457
+      internalID: -1689214254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_2
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 591
+        width: 221
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9950c3c964b71a14aa05e5acde8776b7
+      internalID: 898608580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_3
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 593
+        width: 163
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 866ff809eab246c4ab3f13afac91a97f
+      internalID: 1250248654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_4
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 593
+        width: 189
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07317db946204b84e995a7aa773e2d13
+      internalID: -1176678939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_5
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 413
+        width: 153
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7fd7f81831ab14984ba91bf40ced94
+      internalID: -1185554688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_6
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 409
+        width: 207
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ad952c855739774185baf81b7b02818
+      internalID: -583997030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_7
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 411
+        width: 171
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e52923d9e0916e428e3ffe443f07b8b
+      internalID: 975318871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_8
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 414
+        width: 124
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b04c14e5084226643a26849552f87f97
+      internalID: 898847685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_9
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 412
+        width: 194
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45b10208f4f029d41a65e36e1353fbd5
+      internalID: -1638006809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_10
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 414
+        width: 191
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af7b456b2bf9e24479f6db083fd7cfd5
+      internalID: -1809856040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_11
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 411
+        width: 161
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a58c2e60ef2c6734aa79e4a69c80f966
+      internalID: -1508529641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_12
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 418
+        width: 138
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6091e96ae39ab94e97e826924fef703
+      internalID: 1121529922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_13
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 420
+        width: 76
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d01e4616e799d94684c1cb4aa90278d
+      internalID: 1995407043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 230
+        width: 417
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 506e1612b57df734eb3d083e7ad39cad
+      internalID: -1447355429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_15
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 331
+        width: 140
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 783bde5f27c962f4491c6c8021458494
+      internalID: 445951903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_16
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 241
+        width: 220
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f692312a71cda340b59554d9844d027
+      internalID: 1478539436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_17
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 234
+        width: 377
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07fa98f3d33b10e40b65d96aca33dcb1
+      internalID: 91619945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_19
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 296
+        width: 117
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75f9c0b8d71e4ff4990cbc48a5b2c14e
+      internalID: -1317903999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_20
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 314
+        width: 94
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ae6a0c6a1133b4ba71277de120f453
+      internalID: 2091656209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_21
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 310
+        width: 80
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 669929198c794634fa1fa3618f0927ba
+      internalID: -168921483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_22
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 329
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae450da41acede147a1720bbddb10269
+      internalID: -316192611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_23
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 250
+        width: 165
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a91dc86601286146b394b8707f98004
+      internalID: -361875395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_26
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 250
+        width: 108
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f482bca03f3c6fe44903b9e46bd84037
+      internalID: 1059157090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_27
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 278
+        width: 40
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a989230f43120224e822c96aecc7a517
+      internalID: -554314130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_28
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 274
+        width: 94
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70ddafd1e84e7ad489b7cb1d6e70ec90
+      internalID: 1272690131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_30
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 26
+        width: 171
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66e0178287cc9ac48b88e20bdc4c2a85
+      internalID: 833147235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_31
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 28
+        width: 161
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d35347f0df306c41899cfff86e7fdcb
+      internalID: -1989681629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_33
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 24
+        width: 437
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c914b5a692c2c5746b40227ef212e924
+      internalID: -1316632220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_34
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 132
+        width: 101
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f7111bdeed4dd745ac44b49b98f95e6
+      internalID: -1645727894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_35
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 126
+        width: 157
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c9ff1cf8a57c14a892e935b1afbb96
+      internalID: -1157599479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_36
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 151
+        width: 108
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3278cd9e53adf1948b9938461ebcb2a0
+      internalID: 1015813419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_39
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 28
+        width: 221
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9447aab1819f73b44975fb2a6c0afab4
+      internalID: -1181790465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_43
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 105
+        width: 136
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e86351d7173a02948ad74a6f2224dd5b
+      internalID: -1740985931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_47
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 28
+        width: 154
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1bd49b482d78b2458b90f9bf25a1559
+      internalID: -696791907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_51
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 28
+        width: 167
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5d41c2e5bd50e54d8eeacadfa34e965
+      internalID: -771982659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: part1_camp_objectsss_54
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 28
+        width: 110
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dcbc0ba345645a468ffd70f8631c7e7
+      internalID: 1871298769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      part1_camp_objectsss_39: -1181790465
+      part1_camp_objectsss_4: -1176678939
+      part1_camp_objectsss_22: -316192611
+      part1_camp_objectsss_35: -1157599479
+      part1_camp_objectsss_40: 1776708533
+      part1_camp_objectsss_37: -1738239262
+      part1_camp_objectsss_13: 1995407043
+      part1_camp_objectsss_14: -1447355429
+      part1_camp_objectsss_55: 753320802
+      part1_camp_objectsss_23: -361875395
+      part1_camp_objectsss_26: 1059157090
+      part1_camp_objectsss_27: -554314130
+      part1_camp_objectsss_38: 904740082
+      part1_camp_objectsss_56: -1824909035
+      part1_camp_objectsss_5: -1185554688
+      part1_camp_objectsss_49: -1384844008
+      part1_camp_objectsss_54: 1871298769
+      part1_camp_objectsss_25: 1594965226
+      part1_camp_objectsss_0: 1516342050
+      part1_camp_objectsss_44: 1920312416
+      part1_camp_objectsss_12: 1121529922
+      part1_camp_objectsss_16: 1478539436
+      part1_camp_objectsss_6: -583997030
+      part1_camp_objectsss_32: -1233443180
+      part1_camp_objectsss_36: 1015813419
+      part1_camp_objectsss_1: -1689214254
+      part1_camp_objectsss_7: 975318871
+      part1_camp_objectsss_31: -1989681629
+      part1_camp_objectsss_53: -1196492023
+      part1_camp_objectsss_29: 101077507
+      part1_camp_objectsss_45: 624331836
+      part1_camp_objectsss_15: 445951903
+      part1_camp_objectsss_50: -439433083
+      part1_camp_objectsss_24: -998061872
+      part1_camp_objectsss_46: 1476542409
+      part1_camp_objectsss_30: 833147235
+      part1_camp_objectsss_11: -1508529641
+      part1_camp_objectsss_2: 898608580
+      part1_camp_objectsss_3: 1250248654
+      part1_camp_objectsss_34: -1645727894
+      part1_camp_objectsss_8: 898847685
+      part1_camp_objectsss_33: -1316632220
+      part1_camp_objectsss_21: -168921483
+      part1_camp_objectsss_52: -1048046401
+      part1_camp_objectsss_51: -771982659
+      part1_camp_objectsss_20: 2091656209
+      part1_camp_objectsss_10: -1809856040
+      part1_camp_objectsss_19: -1317903999
+      part1_camp_objectsss_42: -655930572
+      part1_camp_objectsss_41: 611903051
+      part1_camp_objectsss_48: -544848051
+      part1_camp_objectsss_17: 91619945
+      part1_camp_objectsss_28: 1272690131
+      part1_camp_objectsss_43: -1740985931
+      part1_camp_objectsss_57: 1432184408
+      part1_camp_objectsss_47: -696791907
+      part1_camp_objectsss_9: -1638006809
+      part1_camp_objectsss_18: -872296491
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

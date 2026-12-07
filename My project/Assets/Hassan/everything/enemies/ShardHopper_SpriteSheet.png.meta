@@ -1,0 +1,656 @@
+fileFormatVersion: 2
+guid: 85c8188d17cdc07428344102006a442d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 648
+        width: 215
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a1029a7612c38f4596c6d515b4d8918
+      internalID: 501693980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 648
+        width: 211
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13085626d446f244a8b188b78d4af8c1
+      internalID: 1805492714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 648
+        width: 211
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4ae7ba0455dd6e4eb07066ab080ea1c
+      internalID: 1181333104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 648
+        width: 206
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19f32df254fc03e4781ec576a6792e1a
+      internalID: -1984902951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 648
+        width: 216
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ae6cde5c429cff4cb792584e0076e2a
+      internalID: -375083570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 648
+        width: 217
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fced1f15377e58145b341e27164f9f8a
+      internalID: -307132000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 418
+        width: 215
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c997347c4feb3c247a5ded7a02df6f4e
+      internalID: 1219982259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 418
+        width: 209
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 735b944ffbfbe644f85c33e6c0494846
+      internalID: -1488737693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 419
+        width: 178
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a893109a4eaba14d8797e9bf2e54a26
+      internalID: 1458701750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 413
+        width: 191
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd0197e257d54cf4caf41c697e6c12ca
+      internalID: 208297687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 416
+        width: 215
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f120d0048f121a144ad4f31c8257767a
+      internalID: 1377906151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 418
+        width: 216
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ba50963f7d154458bc5127d9181063
+      internalID: 715885050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 223
+        width: 209
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8cc98055033fd54baf431b4e0a93794
+      internalID: -728412763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 223
+        width: 196
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78115e33317d23f4f9ade40ab6c10de4
+      internalID: 833050400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 223
+        width: 256
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21a0dfcf0994efd45bddff3ca2f70ca2
+      internalID: 67568241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 222
+        width: 281
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f3cedd7c4579694dab29c4d201fedfa
+      internalID: 744822487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 222
+        width: 249
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58f506846f6bdf84e894a9c8c8bfe9e7
+      internalID: -1151904371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 223
+        width: 213
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e392eb0bc25f01c4faa666830c301473
+      internalID: 747037961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 15
+        width: 209
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b697376121b131746baeecdc0d88c9ca
+      internalID: 1713634675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 15
+        width: 234
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bc5e9bff3659d741b7ae819eca0ee45
+      internalID: 1163217673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 15
+        width: 206
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fe20d13cefba304686815d483c88c6b
+      internalID: 1717722352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 15
+        width: 199
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fe2481321d3d264f98f8d6c5ea9e28c
+      internalID: 858303368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 15
+        width: 217
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47bf85d351b62674f80f9715f3c1784d
+      internalID: -494136395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShardHopper_SpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 15
+        width: 214
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a3ed1ead96819b4d973eb045b378d08
+      internalID: -1919721276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      ShardHopper_SpriteSheet_20: 51298050
+      ShardHopper_SpriteSheet_25: -845471524
+      ShardHopper_SpriteSheet_28: -1919721276
+      ShardHopper_SpriteSheet_27: -494136395
+      ShardHopper_SpriteSheet_2: 1181333104
+      ShardHopper_SpriteSheet_9: 208297687
+      ShardHopper_SpriteSheet_10: 1377906151
+      ShardHopper_SpriteSheet_22: 1163217673
+      ShardHopper_SpriteSheet_21: 1713634675
+      ShardHopper_SpriteSheet_0: 501693980
+      ShardHopper_SpriteSheet_18: -1151904371
+      ShardHopper_SpriteSheet_8: 1458701750
+      ShardHopper_SpriteSheet_17: 744822487
+      ShardHopper_SpriteSheet_26: 1692059850
+      ShardHopper_SpriteSheet_14: -728412763
+      ShardHopper_SpriteSheet_19: 747037961
+      ShardHopper_SpriteSheet_15: 833050400
+      ShardHopper_SpriteSheet_16: 67568241
+      ShardHopper_SpriteSheet_24: 858303368
+      ShardHopper_SpriteSheet_3: -1984902951
+      ShardHopper_SpriteSheet_5: -307132000
+      ShardHopper_SpriteSheet_13: 1088650134
+      ShardHopper_SpriteSheet_6: 1219982259
+      ShardHopper_SpriteSheet_4: -375083570
+      ShardHopper_SpriteSheet_12: -1087310728
+      ShardHopper_SpriteSheet_7: -1488737693
+      ShardHopper_SpriteSheet_1: 1805492714
+      ShardHopper_SpriteSheet_11: 715885050
+      ShardHopper_SpriteSheet_23: 1717722352
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

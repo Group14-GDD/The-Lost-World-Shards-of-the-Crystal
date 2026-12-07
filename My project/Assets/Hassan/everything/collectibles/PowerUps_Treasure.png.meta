@@ -1,0 +1,737 @@
+fileFormatVersion: 2
+guid: 673cf5267791dc249bd42f13dc974438
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PowerUps_Treasure_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1267
+        width: 235
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 740ae1662d619f94682ddc89b1b53510
+      internalID: -852249844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_1
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 1267
+        width: 234
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c32f850892ef8b4aa2888ffd3a224c3
+      internalID: -722888958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_2
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1267
+        width: 234
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 528393ca18ef47d48b34974a9df5cace
+      internalID: -83085279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_3
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1267
+        width: 256
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9fdcdcba73e59a4baebbd4b3599f13b
+      internalID: -1500205292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_4
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1257
+        width: 300
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a93671afd5a69a4385dc76387de01b9
+      internalID: -1251043437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_11
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 907
+        width: 181
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae0d0c1accd399c47a75a9fbed213427
+      internalID: -1337641885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_12
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 895
+        width: 175
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176e31b7f533df24c9bfffc219284f9f
+      internalID: -432800065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_14
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 895
+        width: 175
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce4c2d20cc490f64bb2b8297fb19aff1
+      internalID: 1267089008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_15
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 890
+        width: 184
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60db1446747e2c442b88dd0fd8e20ac1
+      internalID: -654994794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_17
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 945
+        width: 121
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 402df6b113df2c84289d2a0a3ecf41dc
+      internalID: 34701316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_22
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 955
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dd7af7c30b0f5f45aef022491c5cb22
+      internalID: -861103499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_25
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 480
+        width: 191
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 415de7dd094b81f4b8654a42bf7c6269
+      internalID: -848355912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_26
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 486
+        width: 199
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0274db851a6155241a120a6a2c4b7f09
+      internalID: -1949107458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_28
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 480
+        width: 187
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c5342fd42821cf4b922ef7eced33177
+      internalID: 258468873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_29
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 461
+        width: 151
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c90d0096c6b1cd54386185d3292c2e09
+      internalID: 420280373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_32
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 677
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a2d28c1572fa454fb994649c8c6ee0a
+      internalID: -534060314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_42
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 89
+        width: 212
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfa47cfdc2847684cbac38ef10426d88
+      internalID: -1041835288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_43
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 67
+        width: 262
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: defdc1fa15fbf0c4cb935f9ed210d9ff
+      internalID: 183791193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_44
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 58
+        width: 275
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 272fffd0a7a4d544abe0c3777ddcf9ae
+      internalID: -644029163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_45
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 58
+        width: 290
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0b15c3cb30af2c40bb4bdcf148b3862
+      internalID: -535474300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_52
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 255
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a090c60eac4f9ab4cabed41ba6fb8822
+      internalID: -1699130018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_54
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 236
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99715253451036941b08681ccb6742e3
+      internalID: 158348864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_55
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 208
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35609494a34bf8444930b16b06034195
+      internalID: -375156231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_58
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 183
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d5bac72f100b314dadba3299becd3cf
+      internalID: 613471193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_60
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 155
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d3b767491f409e4ca4b922ba3e12964
+      internalID: 1720423188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PowerUps_Treasure_61
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 130
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e01022e2904ed1a44b87ddf3fc17c708
+      internalID: 1894921876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      PowerUps_Treasure_20: -142597686
+      PowerUps_Treasure_31: 1228116663
+      PowerUps_Treasure_46: 1701367132
+      PowerUps_Treasure_36: -98571046
+      PowerUps_Treasure_64: -201258523
+      PowerUps_Treasure_54: 158348864
+      PowerUps_Treasure_7: 1028444156
+      PowerUps_Treasure_25: -848355912
+      PowerUps_Treasure_34: -292131876
+      PowerUps_Treasure_53: -38956132
+      PowerUps_Treasure_33: 1531963572
+      PowerUps_Treasure_0: -852249844
+      PowerUps_Treasure_4: -1251043437
+      PowerUps_Treasure_17: 34701316
+      PowerUps_Treasure_51: 205712590
+      PowerUps_Treasure_62: -287009669
+      PowerUps_Treasure_57: 1143270940
+      PowerUps_Treasure_38: -2074882358
+      PowerUps_Treasure_27: 303336832
+      PowerUps_Treasure_56: -1036097936
+      PowerUps_Treasure_2: -83085279
+      PowerUps_Treasure_26: -1949107458
+      PowerUps_Treasure_1: -722888958
+      PowerUps_Treasure_16: 1823715397
+      PowerUps_Treasure_19: -180340570
+      PowerUps_Treasure_22: -861103499
+      PowerUps_Treasure_6: 792533646
+      PowerUps_Treasure_52: -1699130018
+      PowerUps_Treasure_28: 258468873
+      PowerUps_Treasure_42: -1041835288
+      PowerUps_Treasure_24: 2118125933
+      PowerUps_Treasure_65: 1625456529
+      PowerUps_Treasure_60: 1720423188
+      PowerUps_Treasure_40: 625562878
+      PowerUps_Treasure_49: 1832969606
+      PowerUps_Treasure_55: -375156231
+      PowerUps_Treasure_48: -2128014131
+      PowerUps_Treasure_41: 2118399611
+      PowerUps_Treasure_43: 183791193
+      PowerUps_Treasure_59: 1542989465
+      PowerUps_Treasure_10: 280077840
+      PowerUps_Treasure_12: -432800065
+      PowerUps_Treasure_32: -534060314
+      PowerUps_Treasure_39: -526840800
+      PowerUps_Treasure_13: 1875988325
+      PowerUps_Treasure_45: -535474300
+      PowerUps_Treasure_23: 146623839
+      PowerUps_Treasure_30: -59085076
+      PowerUps_Treasure_5: 382743432
+      PowerUps_Treasure_35: 752525567
+      PowerUps_Treasure_9: 163955699
+      PowerUps_Treasure_37: 1590165455
+      PowerUps_Treasure_18: -1544764374
+      PowerUps_Treasure_63: 1078438656
+      PowerUps_Treasure_3: -1500205292
+      PowerUps_Treasure_15: -654994794
+      PowerUps_Treasure_50: 200116259
+      PowerUps_Treasure_66: -177411331
+      PowerUps_Treasure_11: -1337641885
+      PowerUps_Treasure_67: 750060834
+      PowerUps_Treasure_58: 613471193
+      PowerUps_Treasure_47: 1520487046
+      PowerUps_Treasure_44: -644029163
+      PowerUps_Treasure_61: 1894921876
+      PowerUps_Treasure_29: 420280373
+      PowerUps_Treasure_8: -264803031
+      PowerUps_Treasure_14: 1267089008
+      PowerUps_Treasure_21: 1565935157
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

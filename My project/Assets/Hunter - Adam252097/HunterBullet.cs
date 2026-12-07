@@ -6,15 +6,13 @@ public class HunterBullet : MonoBehaviour
 {
     public float speed;
     public ABShooting player;
-	public int damage;
+    public int damage;
 
     private Rigidbody2D rb;
     private SpriteRenderer sr;
 
-
-	private float timer = 0;
-	private float lifeTime = 2;
-
+    private float timer = 0;
+    private float lifeTime = 2;
 
     void Start()
     {
@@ -22,41 +20,62 @@ public class HunterBullet : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
         rb = GetComponent<Rigidbody2D>();
 
- 
-        sr.flipX = player.sr.flipX;
+        if (player != null && player.sr != null && sr != null)
+        {
+            sr.flipX = player.sr.flipX;
+        }
     }
 
-   
     void Update()
     {
-         if (sr.flipX)
+        if (rb != null)
         {
-            rb.velocity = new Vector2(-speed, rb.velocity.y);
+            if (sr != null && sr.flipX)
+            {
+                rb.velocity = new Vector2(-speed, rb.velocity.y);
+            }
+            else
+            {
+                rb.velocity = new Vector2(speed, rb.velocity.y);
+            }
         }
-        else
+
+        if ((timer += Time.deltaTime) >= lifeTime)
         {
-            rb.velocity = new Vector2(speed, rb.velocity.y);
+            Destroy(gameObject);
         }
-       
-		if ((timer += Time.deltaTime) >= lifeTime)
-		{  
-			Destroy(gameObject);
-		}
     }
 
-    
-     void OnTriggerEnter2D(Collider2D other)
+    void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.tag == "Enemy")
+        if (other.CompareTag("Enemy"))
         {
-			other.GetComponent<EnemyController>().EnemyTakeDamage(damage);
-			Destroy(gameObject);
+            int finalDamage = damage > 0 ? damage : 1;
+
+            // Support Crystal Guard (EyadCrystalGuard)
+            EyadCrystalGuard crystalGuard = other.GetComponentInParent<EyadCrystalGuard>();
+            if (crystalGuard != null)
+            {
+                crystalGuard.TakeDamage(finalDamage);
+                Destroy(gameObject);
+                return;
+            }
+
+            // Support teammates' enemies (EnemyController)
+            EnemyController enemyController = other.GetComponentInParent<EnemyController>();
+            if (enemyController != null)
+            {
+                enemyController.EnemyTakeDamage(finalDamage);
+                Destroy(gameObject);
+                return;
+            }
+
+            Destroy(gameObject);
         }
-		
-		if (other.tag == "Wall")
-		{
-			Destroy(gameObject);
-		}
+
+        if (other.CompareTag("Wall"))
+        {
+            Destroy(gameObject);
+        }
     }
 }
-

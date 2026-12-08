@@ -4,10 +4,10 @@ using UnityEngine;
 
 public class ShatterBlock : MonoBehaviour
 {
-    public Sprite[] debrisSprites; // Optional: drag 2-3 small rubble sprites from your sheet here
+    public Sprite[] debrisSprites; 
     public int pieceCount = 6;
     public float burstForce = 5f;
-    public bool onlyFromBelow = false; // Check true if you only want it to break when headbutted from below
+    public bool onlyFromBelow = false; 
 
     private bool shattered;
 

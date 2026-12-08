@@ -6,35 +6,31 @@ using UnityEngine.UI;
 public class DialogueTurn
 {
     public string speakerName;
-    public Color nameColor = new Color(0.235f, 0.91f, 1f, 1f); // Default Cyan (#3CE8FF)
-    [TextArea(2, 4)]
+    public Color nameColor = new Color(0.235f, 0.91f, 1f, 1f); 
     public string sentence;
 }
 
 public class NPCDialogue : MonoBehaviour
 {
-    [Header("Dialogue UI")]
     public GameObject dialoguePanel;
     public Text speakerText;
     public Text dialogueText;
     public Button nextButton;
     public Text nextButtonText;
 
-    [Header("Typewriter & Controls")]
     public float typingSpeed = 0.025f;
     public KeyCode shortcutKey = KeyCode.E;
 
-    [Header("Conversation (Hunter & Haven Guide)")]
     public DialogueTurn[] conversation = new DialogueTurn[]
     {
         new DialogueTurn {
             speakerName = "Hunter",
-            nameColor = new Color(1f, 0.82f, 0.36f, 1f), // Warm Gold (#FFD15C)
+            nameColor = new Color(1f, 0.82f, 0.36f, 1f), 
             sentence = "Whew... those floor spikes and that Crystal Guard nearly had me. Who are you, and what is this place?"
         },
         new DialogueTurn {
             speakerName = "Haven Guide",
-            nameColor = new Color(0.235f, 0.91f, 1f, 1f), // Rune Cyan (#3CE8FF)
+            nameColor = new Color(0.235f, 0.91f, 1f, 1f), 
             sentence = "Easy there, traveler. You've reached the Safe Haven—the ruins' ancient magic keeps the monsters out of this sanctuary."
         },
         new DialogueTurn {
@@ -112,7 +108,7 @@ public class NPCDialogue : MonoBehaviour
     {
         if (!isTalking) return;
 
-        // First click finishes typing immediately; next click advances to the next sentence
+       
         if (isTyping)
         {
             if (typingCoroutine != null) StopCoroutine(typingCoroutine);

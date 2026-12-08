@@ -8,7 +8,13 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 0
+    path: 
+    guid: 00000000000000000000000000000000
   - enabled: 1
-    path: Assets/Levels/Level3_SkyStronghold/TheSkyStronghold.unity
-    guid: 0d56dd5739594424cbdc8f358cc58c2d
+    path: Assets/Scenes/L2 - The Broken Ruins - Hatem252389.unity
+    guid: 256258a1446c97841a4c5f20d69b6bfe
+  - enabled: 1
+    path: Assets/Scenes/L3 - Sky Stronghold - Kareem242615.unity
+    guid: 562b19771f1dd6941867acc44cc152b8
   m_configObjects: {}

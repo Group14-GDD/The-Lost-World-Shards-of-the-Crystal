@@ -2,14 +2,10 @@ using UnityEngine;
 
 public class IvyClimb : MonoBehaviour
 {
-    [Header("Climb Settings")]
     public float climbSpeed = 4.5f;
     public float jumpOffForce = 7.5f;
     public bool autoGrabOnMove = true;
-
-    [Header("Optional Prompt UI")]
     public GameObject climbHintUI;
-
     private Rigidbody2D playerRb;
     private Animator playerAnim;
     private float originalGravity;
@@ -25,9 +21,9 @@ public class IvyClimb : MonoBehaviour
     {
         if (!playerInZone || playerRb == null) return;
 
-        float vertical = Input.GetAxisRaw("Vertical"); // W/S or Up/Down arrows
+        float vertical = Input.GetAxisRaw("Vertical"); 
 
-        // Automatically latch onto the vine when pressing Up or Down
+        
         if (!isClimbing && autoGrabOnMove && Mathf.Abs(vertical) > 0.1f)
         {
             StartClimbing();
@@ -35,15 +31,12 @@ public class IvyClimb : MonoBehaviour
 
         if (isClimbing)
         {
-            // Press Space to jump off the vine onto the ledge
             if (Input.GetButtonDown("Jump"))
             {
                 StopClimbing();
                 playerRb.velocity = new Vector2(playerRb.velocity.x, jumpOffForce);
                 return;
             }
-
-            // Climb up/down cleanly; freeze vertical fall when keys are released
             playerRb.velocity = new Vector2(playerRb.velocity.x * 0.5f, vertical * climbSpeed);
 
             SetClimbingAnim(true);

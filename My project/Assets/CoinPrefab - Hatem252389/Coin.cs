@@ -2,11 +2,9 @@ using UnityEngine;
 
 public class Coin : MonoBehaviour
 {
-    [Header("Coin Settings")]
     public int coinValue = 1;
     public AudioClip collectSound;
 
-    [Header("Idle Bob Animation")]
     public float bobSpeed = 3f;
     public float bobHeight = 0.12f;
 

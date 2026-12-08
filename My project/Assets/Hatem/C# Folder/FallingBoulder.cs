@@ -7,7 +7,6 @@ public class FallingBoulder : MonoBehaviour
     public float fallGravity = 1.5f;
     public int damage = 1;
     public Sprite shatteredSprite;
-
     private Rigidbody2D rb;
     private SpriteRenderer sr;
     private bool hasFallen = false;

@@ -4,17 +4,14 @@ using UnityEngine.UI;
 
 public class RuneCheckpoint : MonoBehaviour
 {
-    [Header("Checkpoint Visuals")]
     public Color inactiveColor = Color.white;
-    public Color activeRuneColor = new Color(0.235f, 0.91f, 1f, 1f); // Rune Cyan (#3CE8FF)
+    public Color activeRuneColor = new Color(0.235f, 0.91f, 1f, 1f);
     public float glowPulseSpeed = 2.5f;
 
-    [Header("Checkpoint UI Popup")]
     public Text statusText;
     public string message = "Checkpoint Anchored";
     public float messageDuration = 2.2f;
 
-    [Header("Respawn Offset")]
     public Vector3 respawnOffset = new Vector3(0f, 0.5f, 0f);
 
     private SpriteRenderer sr;

@@ -11,20 +11,17 @@ public class PowerUp : MonoBehaviour
         Shield
     }
 
-    [Header("Select Power-Up Type")]
+    
     public PowerUpType type = PowerUpType.SpeedBoost;
 
-    [Header("Sprites (Assign Once on Prefab)")]
     public Sprite speedSprite;
     public Sprite jumpSprite;
     public Sprite shieldSprite;
 
-    [Header("Effect Settings")]
     public float duration = 6f;
     public float speedMultiplier = 1.5f;
     public float jumpMultiplier = 1.35f;
 
-    [Header("Idle Hover Animation")]
     public float bobSpeed = 2.5f;
     public float bobHeight = 0.12f;
 
@@ -74,7 +71,6 @@ public class PowerUp : MonoBehaviour
 
         collected = true;
 
-        // Hide visual & collider while buff timer runs
         GetComponent<SpriteRenderer>().enabled = false;
         GetComponent<Collider2D>().enabled = false;
 
@@ -89,7 +85,7 @@ public class PowerUp : MonoBehaviour
         {
             PlayerHealth health = player.GetComponent<PlayerHealth>();
             if (health != null) health.hasShield = true;
-            if (playerSR != null) playerSR.color = new Color(1f, 0.9f, 0.35f, 1f); // Gold aura
+            if (playerSR != null) playerSR.color = new Color(1f, 0.9f, 0.35f, 1f); 
 
             yield return new WaitForSeconds(duration);
 
@@ -98,13 +94,13 @@ public class PowerUp : MonoBehaviour
         }
         else if (type == PowerUpType.SpeedBoost)
         {
-            if (playerSR != null) playerSR.color = new Color(0.4f, 0.85f, 1f, 1f); // Blue aura
+            if (playerSR != null) playerSR.color = new Color(0.4f, 0.85f, 1f, 1f); 
             yield return ModifyPlayerStat(player, new[] { "moveSpeed", "speed", "runSpeed" }, speedMultiplier);
             if (playerSR != null) playerSR.color = Color.white;
         }
         else if (type == PowerUpType.JumpBoost)
         {
-            if (playerSR != null) playerSR.color = new Color(0.45f, 1f, 0.5f, 1f); // Green aura
+            if (playerSR != null) playerSR.color = new Color(0.45f, 1f, 0.5f, 1f); 
             yield return ModifyPlayerStat(player, new[] { "jumpForce", "jumpHeight", "jumpPower" }, jumpMultiplier);
             if (playerSR != null) playerSR.color = Color.white;
         }

@@ -3,13 +3,11 @@ using UnityEngine;
 
 public class SpikeTrap : MonoBehaviour
 {
-    [Header("Spike Sprites (0 = Hidden, 1 = Rising, 2 = Full, 3 = Bloody)")]
     public Sprite hiddenSprite;
     public Sprite risingSprite;
     public Sprite extendedSprite;
     public Sprite bloodySprite;
 
-    [Header("Timing")]
     public float riseStepDelay = 0.08f;
     public float resetDelay = 2.5f;
 
@@ -75,7 +73,6 @@ public class SpikeTrap : MonoBehaviour
 
         yield return new WaitForSeconds(resetDelay);
 
-        // Reset back to hidden clean spikes
         hasBlood = false;
         isExtended = false;
         isTriggered = false;

@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class SpikeHazard : MonoBehaviour
 {
-    [Header("Spike Damage Settings")]
     public int damage = 1;
     public float knockbackForceY = 6f;
 

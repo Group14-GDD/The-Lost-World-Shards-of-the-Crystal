@@ -4,16 +4,14 @@ using UnityEngine.UI;
 
 public class PlayerHealth : MonoBehaviour
 {
-    [Header("Health Settings")]
     public int maxHealth = 3;
     public int currentHealth;
     public float invincibilityTime = 1.0f;
 
-    [Header("Health Bar UI (Assign Whichever Your Prefab Uses)")]
     public Slider healthSlider;
     public Image healthFillImage;
 
-    [HideInInspector] public bool hasShield = false;
+   public bool hasShield = false;
 
     private bool isInvincible = false;
     private SpriteRenderer sr;

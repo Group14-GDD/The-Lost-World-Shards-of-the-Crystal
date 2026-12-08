@@ -10,15 +10,10 @@ public class ZoneRegion
 
 public class ZoneCameraConfiner : MonoBehaviour
 {
-    [Header("References")]
     public Transform player;
     public ZoneTitleBanner titleBanner;
 
-    [Header("All Zones (In Order: 1 to 4)")]
     public ZoneRegion[] zones;
-
-    [Header("Camera Glide Settings")]
-    [Tooltip("Higher = snappier follow; lower (4-6) = smooth cinematic glide between zones.")]
     public float smoothSpeed = 6f;
     public Vector3 offset = new Vector3(0f, 0.5f, -10f);
 
@@ -39,7 +34,6 @@ public class ZoneCameraConfiner : MonoBehaviour
     {
         if (player == null || zones == null || zones.Length == 0) return;
 
-        // Detect which zone box Hunter is currently standing inside
         for (int i = 0; i < zones.Length; i++)
         {
             if (zones[i].cameraBounds != null && zones[i].cameraBounds.OverlapPoint(player.position))
@@ -55,7 +49,6 @@ public class ZoneCameraConfiner : MonoBehaviour
 
         Vector3 targetPos = player.position + offset;
 
-        // Clamp camera strictly inside the active zone's bounds
         if (currentZoneIndex >= 0 && zones[currentZoneIndex].cameraBounds != null)
         {
             Bounds b = zones[currentZoneIndex].cameraBounds.bounds;

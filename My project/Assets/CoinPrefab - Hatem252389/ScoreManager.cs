@@ -6,10 +6,8 @@ public class ScoreManager : MonoBehaviour
 {
     public static ScoreManager Instance;
 
-    [Header("Score Settings")]
     public int currentCoins = 0;
 
-    [Header("UI Reference (Assign Whichever You Use)")]
     public TextMeshProUGUI coinTMPText;
     public Text coinLegacyText;
 

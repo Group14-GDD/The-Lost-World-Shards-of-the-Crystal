@@ -3,18 +3,15 @@ using UnityEngine;
 
 public class CrystalGuardAI : MonoBehaviour
 {
-    [Header("Stats & Patrol")]
     public int maxHealth = 6;
     public float moveSpeed = 1.6f;
 
-    [Header("Detection & Combat")]
     public float detectionRange = 8f;
     public float attackRange = 2.4f;
     public float attackCooldown = 2.5f;
     public float blockDuration = 1.5f;
-    [Range(0f, 1f)] public float blockChance = 0.45f;
+    public float blockChance = 0.45f;
 
-    [Header("Slam Hitbox")]
     public Transform attackPoint;
     public float attackRadius = 1.3f;
     public int attackDamage = 2;

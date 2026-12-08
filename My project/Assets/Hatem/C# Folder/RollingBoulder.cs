@@ -33,7 +33,6 @@ public class RollingBoulder : MonoBehaviour
     {
         if (hasBroken) return;
 
-        // 1. Hunter pushes the stone to start it rolling
         if (!isRolling && collision.gameObject.CompareTag("Player"))
         {
             rollDirection = (transform.position.x >= collision.transform.position.x) ? 1f : -1f;
@@ -41,7 +40,6 @@ public class RollingBoulder : MonoBehaviour
             rb.constraints = RigidbodyConstraints2D.FreezeRotation;
         }
 
-        // 2. Rolling stone hits the Crystal Guard and shoves it toward the spikes
         if (isRolling && collision.gameObject.CompareTag("Enemy"))
         {
             CrystalGuardAI guard = collision.gameObject.GetComponent<CrystalGuardAI>();

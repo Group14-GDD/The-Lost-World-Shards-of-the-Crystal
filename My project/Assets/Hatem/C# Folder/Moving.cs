@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class Moving : MonoBehaviour
 {
-    [Header("Movement Settings")]
     public Vector2 moveOffset = new Vector2(0f, 2.5f);
     public float speed = 2f;
 

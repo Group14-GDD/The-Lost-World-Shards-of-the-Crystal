@@ -5,10 +5,8 @@ using UnityEngine.UI;
 [RequireComponent(typeof(CanvasGroup))]
 public class ZoneTitleBanner : MonoBehaviour
 {
-    [Header("Zone Name")]
     public string zoneName = "ZONE 1 — THE SHATTERED ARCHES";
 
-    [Header("Timings (Seconds)")]
     public float fadeInDuration = 0.4f;
     public float visibleDuration = 2.0f;
     public float fadeOutDuration = 0.6f;
@@ -39,7 +37,6 @@ public class ZoneTitleBanner : MonoBehaviour
 
     IEnumerator BannerRoutine()
     {
-        // Fade In
         float t = 0f;
         while (t < fadeInDuration)
         {
@@ -48,11 +45,8 @@ public class ZoneTitleBanner : MonoBehaviour
             yield return null;
         }
         canvasGroup.alpha = 1f;
-
-        // Stay visible for 2 seconds
         yield return new WaitForSeconds(visibleDuration);
 
-        // Fade Out
         t = 0f;
         while (t < fadeOutDuration)
         {

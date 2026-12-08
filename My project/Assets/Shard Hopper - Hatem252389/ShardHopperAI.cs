@@ -3,13 +3,11 @@ using UnityEngine;
 
 public class ShardHopperAI : MonoBehaviour
 {
-    [Header("Patrol & Hopper Settings")]
     public float patrolRange = 4f;
     public float speed = 2.5f;
     public float jumpForce = 4.5f;
     public float timeBetweenHops = 1.5f;
 
-    [Header("Targeting & Attack")]
     public float detectionRange = 7f;
     public float attackRange = 3.2f;
     public float attackCooldown = 2f;

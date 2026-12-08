@@ -1,4 +1,3 @@
-
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -49,14 +48,7 @@ public class Portal : MonoBehaviour
 
         yield return new WaitForSeconds(completionMessageDuration);
 
-        if (!string.IsNullOrEmpty(nextSceneName))
-        {
-            SceneManager.LoadScene(nextSceneName);
-        }
-        else
-        {
-            Debug.LogWarning("Next scene name has not been assigned yet.");
-        }
+        SceneManager.LoadScene(1);
     }
 
     void OnTriggerEnter2D(Collider2D other)
@@ -64,6 +56,7 @@ public class Portal : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerNearby = true;
+            SceneManager.LoadScene(1);
         }
     }
 

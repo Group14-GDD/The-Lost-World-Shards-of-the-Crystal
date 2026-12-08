@@ -17,4 +17,13 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/L3 - Sky Stronghold - Kareem242615.unity
     guid: 562b19771f1dd6941867acc44cc152b8
+  - enabled: 1
+    path: Assets/Hassan/L1 - Verdant Ruins - Hassan252687.unity
+    guid: f38878788a9960b4bb3ef6a7651314ba
+  - enabled: 1
+    path: Assets/Scenes/L5 - The Fortress Approach - Eyad256737.unity
+    guid: ea70da2330410524d983d6c9586727a4
+  - enabled: 1
+    path: Assets/Scenes/L6 - The Final Confrontation - Eyad250522.unity
+    guid: dbfff299bb48b3f4f9fe62879f2d80ae
   m_configObjects: {}

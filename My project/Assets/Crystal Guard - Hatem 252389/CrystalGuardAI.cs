@@ -43,7 +43,9 @@ public class CrystalGuardAI : MonoBehaviour
     void FindPlayer()
     {
         GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
-        if (playerObj != null) player = playerObj.transform;
+
+        if (playerObj != null)
+            player = playerObj.transform;
     }
 
     void Update()
@@ -51,12 +53,16 @@ public class CrystalGuardAI : MonoBehaviour
         if (player == null)
         {
             FindPlayer();
-            if (player == null) return;
+
+            if (player == null)
+                return;
         }
 
-        if (isBusy || isKnockedBack) return;
+        if (isBusy || isKnockedBack)
+            return;
 
-        float distanceToPlayer = Vector2.Distance(transform.position, player.position);
+        float distanceToPlayer =
+            Vector2.Distance(transform.position, player.position);
 
         if (distanceToPlayer <= attackRange)
         {
@@ -84,18 +90,22 @@ public class CrystalGuardAI : MonoBehaviour
     void GuardIdle()
     {
         StopMoving();
+
         if (player != null)
-        {
             FacePlayer();
-        }
     }
 
     void ChasePlayer()
     {
         anim.SetBool("isWalking", true);
+
         bool playerIsRight = player.position.x > transform.position.x;
         Flip(playerIsRight);
-        rb.velocity = new Vector2((playerIsRight ? 1f : -1f) * moveSpeed, rb.velocity.y);
+
+        rb.velocity = new Vector2(
+            (playerIsRight ? 1f : -1f) * moveSpeed,
+            rb.velocity.y
+        );
     }
 
     void StopMoving()
@@ -121,12 +131,28 @@ public class CrystalGuardAI : MonoBehaviour
 
         Vector2 hitOrigin = attackPoint != null
             ? (Vector2)attackPoint.position
-            : (Vector2)transform.position + new Vector2(isFacingRight ? 1.2f : -1.2f, -0.2f);
+            : (Vector2)transform.position +
+              new Vector2(isFacingRight ? 1.2f : -1.2f, -0.2f);
 
-        Collider2D hitPlayer = Physics2D.OverlapCircle(hitOrigin, attackRadius, playerLayer);
+        Collider2D hitPlayer =
+            Physics2D.OverlapCircle(hitOrigin, attackRadius, playerLayer);
+
         if (hitPlayer != null)
         {
-            Debug.Log("Crystal Guard slammed Hunter for " + attackDamage + " damage!");
+            HunterStats hunterStats =
+                hitPlayer.GetComponentInParent<HunterStats>();
+
+            if (hunterStats != null)
+            {
+                hunterStats.TakeDamage(attackDamage);
+                Debug.Log("Crystal Guard damaged Hunter.");
+            }
+            else
+            {
+                Debug.LogWarning(
+                    "Attack hit a collider, but HunterStats was not found."
+                );
+            }
         }
 
         yield return new WaitForSeconds(0.35f);
@@ -139,11 +165,14 @@ public class CrystalGuardAI : MonoBehaviour
     {
         isBusy = true;
         isBlocking = true;
+
         StopMoving();
         FacePlayer();
 
         anim.SetBool("isBlocking", true);
+
         yield return new WaitForSeconds(blockDuration);
+
         anim.SetBool("isBlocking", false);
 
         isBlocking = false;
@@ -156,12 +185,17 @@ public class CrystalGuardAI : MonoBehaviour
         StartCoroutine(KnockbackRoutine(knockbackVelocity, duration));
     }
 
-    IEnumerator KnockbackRoutine(Vector2 knockbackVelocity, float duration)
+    IEnumerator KnockbackRoutine(
+        Vector2 knockbackVelocity,
+        float duration
+    )
     {
         isKnockedBack = true;
         anim.SetBool("isWalking", false);
         rb.velocity = knockbackVelocity;
+
         yield return new WaitForSeconds(duration);
+
         isKnockedBack = false;
     }
 
@@ -169,8 +203,10 @@ public class CrystalGuardAI : MonoBehaviour
     {
         if (isBlocking && player != null)
         {
-            bool attackFromFront = (isFacingRight && player.position.x > transform.position.x) ||
-                                   (!isFacingRight && player.position.x < transform.position.x);
+            bool attackFromFront =
+                (isFacingRight && player.position.x > transform.position.x) ||
+                (!isFacingRight && player.position.x < transform.position.x);
+
             if (attackFromFront)
             {
                 Debug.Log("Crystal Guard blocked the frontal attack!");
@@ -188,7 +224,9 @@ public class CrystalGuardAI : MonoBehaviour
     IEnumerator HitFlash()
     {
         sr.color = new Color(1f, 0.45f, 0.45f, 1f);
+
         yield return new WaitForSeconds(0.12f);
+
         sr.color = Color.white;
     }
 
@@ -196,7 +234,12 @@ public class CrystalGuardAI : MonoBehaviour
     {
         isBusy = true;
         StopMoving();
-        GetComponent<Collider2D>().enabled = false;
+
+        Collider2D guardCollider = GetComponent<Collider2D>();
+
+        if (guardCollider != null)
+            guardCollider.enabled = false;
+
         Destroy(gameObject, 0.4f);
     }
 
@@ -206,24 +249,41 @@ public class CrystalGuardAI : MonoBehaviour
         {
             isFacingRight = true;
             sr.flipX = false;
+
             if (attackPoint != null)
-                attackPoint.localPosition = new Vector3(Mathf.Abs(attackPoint.localPosition.x), attackPoint.localPosition.y, 0f);
+            {
+                attackPoint.localPosition = new Vector3(
+                    Mathf.Abs(attackPoint.localPosition.x),
+                    attackPoint.localPosition.y,
+                    0f
+                );
+            }
         }
         else if (!goRight && isFacingRight)
         {
             isFacingRight = false;
             sr.flipX = true;
+
             if (attackPoint != null)
-                attackPoint.localPosition = new Vector3(-Mathf.Abs(attackPoint.localPosition.x), attackPoint.localPosition.y, 0f);
+            {
+                attackPoint.localPosition = new Vector3(
+                    -Mathf.Abs(attackPoint.localPosition.x),
+                    attackPoint.localPosition.y,
+                    0f
+                );
+            }
         }
     }
 
     void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.cyan;
+
         Vector2 hitOrigin = attackPoint != null
             ? (Vector2)attackPoint.position
-            : (Vector2)transform.position + new Vector2(isFacingRight ? 1.2f : -1.2f, -0.2f);
+            : (Vector2)transform.position +
+              new Vector2(isFacingRight ? 1.2f : -1.2f, -0.2f);
+
         Gizmos.DrawWireSphere(hitOrigin, attackRadius);
     }
 }

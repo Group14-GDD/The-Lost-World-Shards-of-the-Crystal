@@ -102248,33 +102248,17 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 648319313, guid: 484b14f3f44e80340a065660fd077438, type: 3}
-      propertyPath: moveSpeed
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 648319313, guid: 484b14f3f44e80340a065660fd077438, type: 3}
-      propertyPath: jumpHeight
-      value: 4
-      objectReference: {fileID: 0}
+    - target: {fileID: 2087626197, guid: 484b14f3f44e80340a065660fd077438, type: 3}
+      propertyPath: healthFillImage
+      value: 
+      objectReference: {fileID: 1456518129}
     - target: {fileID: 769193999700580711, guid: 484b14f3f44e80340a065660fd077438, type: 3}
       propertyPath: m_Name
       value: Hunter
       objectReference: {fileID: 0}
-    - target: {fileID: 769193999700580711, guid: 484b14f3f44e80340a065660fd077438, type: 3}
-      propertyPath: m_TagString
-      value: Player
-      objectReference: {fileID: 0}
     - target: {fileID: 1594702343482135534, guid: 484b14f3f44e80340a065660fd077438, type: 3}
       propertyPath: m_RootOrder
       value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 1594702343482135534, guid: 484b14f3f44e80340a065660fd077438, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.7891735
-      objectReference: {fileID: 0}
-    - target: {fileID: 1594702343482135534, guid: 484b14f3f44e80340a065660fd077438, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.8539745
       objectReference: {fileID: 0}
     - target: {fileID: 1594702343482135534, guid: 484b14f3f44e80340a065660fd077438, type: 3}
       propertyPath: m_LocalPosition.x
@@ -102315,10 +102299,6 @@ PrefabInstance:
     - target: {fileID: 1594702343482135534, guid: 484b14f3f44e80340a065660fd077438, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9008274658257589584, guid: 484b14f3f44e80340a065660fd077438, type: 3}
-      propertyPath: m_SortingOrder
-      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 484b14f3f44e80340a065660fd077438, type: 3}
@@ -183327,29 +183307,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 819
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &2087626189 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 769193999700580711, guid: 484b14f3f44e80340a065660fd077438, type: 3}
-  m_PrefabInstance: {fileID: 1157957150}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &2087626197
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2087626189}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0f4b14195315618498de6c406693c676, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  maxHealth: 3
-  currentHealth: 0
-  invincibilityTime: 1
-  healthSlider: {fileID: 0}
-  healthFillImage: {fileID: 1456518129}
-  hasShield: 0
 --- !u!1 &2090208693
 GameObject:
   m_ObjectHideFlags: 0

@@ -42,7 +42,7 @@ public class HunterStats : MonoBehaviour
 				sr.enabled = true;
 			}
 		}
-		scoreUI.text = " " + score; //convert number of coins to string to show on HUD
+		// scoreUI.text = " " + score; //convert number of coins to string to show on HUD
 		
 		livesUI.text = " " + lives; //convert number of lives to string to show on HUD
 	}
@@ -59,7 +59,7 @@ public class HunterStats : MonoBehaviour
 				health = 0;
             if (lives > 0 && health == 0)
             {
-                FindObjectOfType<LevelManager>().RespawnPlayer();
+                FindObjectOfType<Adam252097LevelManager>().RespawnPlayer();
                 health = 3;
 				healthBar.fillAmount = this.health/3f; //replenish the health bar so it's fully green again
                 lives--;
